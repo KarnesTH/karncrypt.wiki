@@ -9,5 +9,3 @@ KarnCrypt ist dein Passwort-Manager für den lokalen Gebrauch. Egal ob Zugangsda
 ## Inhaltsverzeichnis
 1. [Installation](Installation)
 2. [Erste Schritte](Erste-Schritte)
-3. [Funktionen](Funktionen)
-4. [FAQ](FAQ)
