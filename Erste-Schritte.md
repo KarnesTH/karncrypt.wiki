@@ -25,20 +25,11 @@ Beim ersten Start von KarnCrypt hast du zwei Möglichkeiten:
 - Je länger, desto sicherer
 
 ## Hauptoberfläche
-Die Hauptoberfläche teilt sich in drei Bereiche:
-- Links: Kategorien und Einstellungen
-- Mitte: Liste deiner Einträge
-- Rechts: Details zum ausgewählten Eintrag
+Die Hauptoberfläche ist in Tabs aufgeteilt:
+- Übersicht: Beinhaltet das Dashboard, mit einer Übersicht wie sicher deine Passwörter sind
+- Passwörter: Beinhaltet die Tabelle deiner gespeicherten Passwörter
+- Generator: Beinhaltet einen Passwort-Generator der je nach eingestelter Länge ein zufälliges Passwort erstellt
 
-## Ersten Eintrag erstellen
-1. Klicke auf das "+" Symbol
-2. Wähle eine Kategorie (z.B. "Webseiten")
-3. Fülle die Felder aus:
-   - Titel (z.B. "GitHub")
-   - Benutzername
-   - Passwort
-   - Optional: Weitere Notizen
-4. Speichere den Eintrag
 
 ## Tipps
 - Nutze den Passwort-Generator für sichere Passwörter
