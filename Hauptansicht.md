@@ -25,7 +25,7 @@ Die drei Icons oben rechts zeigen:
 
 > **Hinweis**
 >
-> Es ist ratsam vor dem beenden der Anwendung sich Auszuloggen um einen sauberes beenden zu gewährleisten.
+> Es ist ratsam vor dem beenden der Anwendung sich Auszuloggen um ein sauberes beenden zu gewährleisten.
 
 ## 1. Übersicht
 
@@ -45,7 +45,7 @@ Die drei Icons oben rechts zeigen:
 ![Passwörter](https://github.com/KarnesTH/karncrypt/blob/main/images/karncrypt_tab_passwords.png)
 
 1. Die Suchleiste ermöglicht euch schnell nach bestimmten Passwörtern zu suchen oder die Sortierung zu filtern
-2. Die Tabelle zeigt euch eure gespeicherten Passwörter. Sobald ihr auf das Augen-Icon klickt werdet ihr aufgefordert euer Master Passwort einzugeben. War das erfolgreich wir euch euer Passwort in Klartext angezeigt und ihr habt die Möglichkeit das Passwort in die Zwischenablage zu kopieren. Unter anderem habt ihr rechts in den Aktionen die Möglichkeit, die Einträge zu Editieren oder zu löschen
+2. Die Tabelle zeigt euch eure gespeicherten Passwörter. Sobald ihr auf das Augen-Icon klickt werdet ihr aufgefordert euer Master Passwort einzugeben. War das erfolgreich wird euch euer Passwort in Klartext angezeigt und ihr habt die Möglichkeit das Passwort in die Zwischenablage zu kopieren. Unter anderem habt ihr rechts in den Aktionen die Möglichkeit, die Einträge zu Editieren oder zu löschen
 
 ## 3. Generator
 
