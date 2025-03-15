@@ -17,7 +17,7 @@ Beim ersten Start von KarnCrypt hast du zwei Möglichkeiten:
 > **Hinweis**
 >
 > Der Datenbankname muss nicht unbedingt geändert werden.
-> Wenn ihr Änderungen macht stellt sicher das ihr der Name mit .db beendet wird z.B. `test_db.db`
+> Wenn ihr Änderungen macht stellt sicher das der Name mit .db beendet wird. z.B. `test_db.db`
 
 2. Hier kannst du einen Pfad angeben, wo du die Datenbank-Datei speichern möchtest.
 
